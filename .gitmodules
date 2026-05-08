@@ -1,0 +1,6 @@
+[submodule "hello-world"]
+	path = hello-world
+	url = file:///Users/akashkumar/Desktop/repo-demo/remotes/hello-world.git
+[submodule "hello-universe"]
+	path = hello-universe
+	url = file:///Users/akashkumar/Desktop/repo-demo/remotes/hello-universe.git
