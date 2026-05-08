@@ -1,0 +1,15 @@
+services:
+  main:
+    build:
+      context: .
+    image: main-repo:latest
+
+  hello-world:
+    build:
+      context: ./hello-world
+    image: hello-world:latest
+
+  hello-universe:
+    build:
+      context: ./hello-universe
+    image: hello-universe:latest
